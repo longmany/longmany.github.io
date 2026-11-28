@@ -1,0 +1,253 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的个人主页</title>
+
+  <!-- 艺术字体：柳建茂草书（书法草书风格） -->
+  <link rel="stylesheet" href="https://fonts.loli.net/css2?family=Liu+Jian+Mao+Cao&display=swap">
+
+  <!-- 艺术字体：Great Vibes（英文手写体） -->
+  <link rel="stylesheet" href="https://fonts.loli.net/css2?family=Great+Vibes&display=swap">
+
+  <!-- 样式文件 -->
+  <link rel="stylesheet" href="css/style.css?v=19">
+</head>
+
+<body>
+  <!-- ========== 顶部胶囊状导航栏 ========== -->
+  <header class="navbar">
+    <nav class="nav-capsule">
+      <div class="nav-brand">
+        <a href="#home" class="nav-logo"><img src="assets/dinosaur.svg" alt="恐龙 logo"></a>
+        <span class="nav-name">龙许多</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">首页</a></li>
+        <li><a href="#" class="nav-link">关于</a></li>
+        <li><a href="#experience" class="nav-link">比赛</a></li>
+        <li><a href="#activity" class="nav-link">活动</a></li>
+        <li><a href="#" class="nav-link">项目</a></li>
+        <li><a href="#" class="nav-link">联系</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========== 首屏：左侧艺术字+卡通伙伴，右侧个人介绍卡 ========== -->
+  <main class="hero" id="home">
+    <!-- 四周装饰：漂浮的小元素 -->
+    <div class="hero-decor" aria-hidden="true">
+      <span class="decor decor-dot dot-1"></span>
+      <span class="decor decor-dot dot-2"></span>
+      <span class="decor decor-dot dot-3"></span>
+      <span class="decor decor-leaf leaf-1"></span>
+      <span class="decor decor-leaf leaf-2"></span>
+      <span class="decor decor-spark spark-1"></span>
+      <span class="decor decor-spark spark-2"></span>
+    </div>
+
+    <div class="hero-left">
+      <div class="hero-name">
+        <h1 class="art-text">小龙多多</h1>
+        <p class="hero-en">Dracoduo</p>
+      </div>
+
+      <!-- 卡通形象组合：噜噜、奶龙、熊二 -->
+      <div class="cute-crew">
+        <div class="cute lulu" data-char="噜噜">
+          <img class="cute-img" src="assets/lulu.webp" alt="噜噜" loading="lazy">
+          <div class="cute-shadow"></div>
+          <p class="cute-name">噜噜</p>
+        </div>
+
+        <div class="cute nailong" data-char="奶龙">
+          <img class="cute-img" src="assets/nailong.webp" alt="奶龙" loading="lazy">
+          <div class="cute-shadow"></div>
+          <p class="cute-name">奶龙</p>
+        </div>
+
+        <div class="cute xionger" data-char="熊二">
+          <img class="cute-img" src="assets/xionger.webp" alt="熊二" loading="lazy">
+          <div class="cute-shadow"></div>
+          <p class="cute-name">熊二</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 个人介绍卡（框架先行，经历后续补充） -->
+    <aside class="hero-intro reveal">
+      <p class="intro-kicker">关于我 <span>ABOUT&nbsp;ME</span></p>
+      <div class="intro-line"></div>
+      <p class="intro-text">
+        我是<strong>龙许多</strong>，本科就读于湘江卓越工程师学院湖南农业大学分院，
+        师从李泽湘教授。
+      </p>
+      <p class="intro-text intro-text-sub">
+        作为一名大一新生，我的故事才刚刚开始。这里暂时还没有丰富的履历，
+        但每一次尝试、每一场比赛，都会成为这张简历上新的一行。
+      </p>
+
+      <!-- 待补充占位：后续经历逐步填入 -->
+      <div class="intro-pending">
+        <span class="pending-dot"></span>
+        <span>更多经历 · 正在路上</span>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ========== 比赛板块 ========== -->
+  <section class="experience" id="experience">
+    <div class="section-head reveal">
+      <p class="section-index">COMPETITION — 01</p>
+      <h2 class="section-title">比赛</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <!-- 闭幕式集体照封面 + 详情页入口 -->
+    <div class="exp-cover reveal">
+      <figure class="cover-photo cover-main" data-full="assets/hackathon-group-wide.jpg">
+        <img src="assets/hackathon-group-wide.jpg" alt="南京首届数学黑客松闭幕式全员合影" loading="lazy">
+        <figcaption>Math Hackathon 2026 · 闭幕式全员合影</figcaption>
+      </figure>
+
+      <figure class="cover-photo cover-sub" data-full="assets/hackathon-group-fisheye.jpg">
+        <img src="assets/hackathon-group-fisheye.jpg" alt="闭幕式全景合影" loading="lazy">
+        <figcaption>全景视角</figcaption>
+      </figure>
+
+      <div class="cover-mask"></div>
+
+      <div class="cover-info">
+        <p class="cover-kicker">2026 · 南京 · 中秋</p>
+        <h3 class="cover-title">南京首届数学黑客松</h3>
+        <p class="cover-subtitle">IT Math Hackathon · 一场不做 Demo 的黑客松 · 56 小时</p>
+        <a href="experience.html" class="cover-toggle">
+          <span class="toggle-text">了解这段经历</span>
+          <span class="toggle-chevron" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 9l6 6 6-6" />
+            </svg>
+          </span>
+        </a>
+      </div>
+    </div>
+
+    <!-- 更多比赛：暖科技 Mini 科创工作坊（大屏展示位） -->
+    <div class="comp-more reveal">
+      <p class="comp-more-head">MORE COMPETITIONS · 更多比赛</p>
+
+      <div class="stage">
+        <div class="exp-cover exp-cover--screen">
+          <figure class="cover-photo cover-main" data-full="assets/minicamp/cover.jpg">
+            <img src="assets/minicamp/cover.jpg" alt="暖科技 Mini 科创工作坊集体合影" loading="lazy">
+            <figcaption>Mini 科创工作坊 · 全员合影</figcaption>
+          </figure>
+
+          <figure class="cover-photo cover-sub" data-full="assets/minicamp/idea-jingyi.jpg">
+            <img src="assets/minicamp/idea-jingyi.jpg" alt="净衣匣方案展示板" loading="lazy">
+            <figcaption>净衣匣 · 方案板</figcaption>
+          </figure>
+
+          <div class="cover-mask"></div>
+
+          <div class="cover-info">
+            <p class="cover-kicker">2026.11.07 — 11.08 · 长沙 · 湘江科创院</p>
+            <h3 class="cover-title">暖科技 Mini 科创工作坊</h3>
+            <p class="cover-subtitle">两天 mini camp · 想法从暖环，到暖风衣，再到净衣匣</p>
+            <a href="minicamp.html" class="cover-toggle">
+              <span class="toggle-text">了解这段经历</span>
+              <span class="toggle-chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 活动板块：我主持的大会与比赛 ========== -->
+  <section class="activity" id="activity">
+    <div class="section-head reveal">
+      <p class="section-index">ACTIVITY — 02</p>
+      <h2 class="section-title">活动</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="activity-grid">
+      <article class="activity-card reveal">
+        <p class="activity-kicker">HOST · 01</p>
+        <h3 class="activity-title">大会主持</h3>
+        <p class="activity-text">
+          从开场串词、嘉宾介绍到流程控场，记录我主持过的每一场大会。
+        </p>
+        <span class="activity-empty"><span class="pending-dot"></span>内容整理中</span>
+      </article>
+
+      <a class="activity-card activity-card-link reveal" href="dance.html">
+        <p class="activity-kicker">DANCE · 02</p>
+        <h3 class="activity-title">跳舞活动</h3>
+        <p class="activity-text">
+          秋游、登山、聚会里的跳舞现场，一个活动就是一个子页面。
+        </p>
+        <span class="activity-more">
+          进入活动子页面
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14" />
+            <path d="M13 6l6 6-6 6" />
+          </svg>
+        </span>
+      </a>
+
+      <a class="activity-card activity-card-link reveal" href="branch.html">
+        <p class="activity-kicker">BRANCH · 03</p>
+        <h3 class="activity-title">支部活动</h3>
+        <p class="activity-text">
+          担任团支书期间组织的主题班会、团日活动与志愿服务，从选题、策划到现场都由自己盯完。
+        </p>
+        <span class="activity-more">
+          进入活动子页面
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14" />
+            <path d="M13 6l6 6-6 6" />
+          </svg>
+        </span>
+      </a>
+
+      <a class="activity-card activity-card-link reveal" href="practice.html">
+        <p class="activity-kicker">ACTIVITY · 04</p>
+        <h3 class="activity-title">活动部工作</h3>
+        <p class="activity-text">
+          在学生会活动部做过的 8 件事：换届大会礼仪、交流大会主持、师生洽谈方案与报名通道、廉政方案、会场整理与材料归档。
+        </p>
+        <span class="activity-more">
+          查看工作记录
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14" />
+            <path d="M13 6l6 6-6 6" />
+          </svg>
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== 图片灯箱 ========== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="关闭大图">&times;</button>
+    <img src="" alt="比赛照片大图" id="lightboxImg">
+  </div>
+
+  <!-- 逻辑文件 -->
+  <script src="js/main.js?v=5"></script>
+</body>
+
+</html>
